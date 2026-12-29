@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite*
+*.pem
+*.key
+inventario.ini
+respaldos/
+evidencias/
